@@ -1,1 +1,2 @@
-Welcome to the rails-app wiki!
+# Welcome to the rails-app wiki!
+
